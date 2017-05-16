@@ -1,1 +1,1 @@
-# [Lecture 1]
+# [Lecture 1](https://github.com/LaroLuo/learn/wiki/Week-1)
