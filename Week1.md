@@ -17,7 +17,11 @@ Use sizeof() and not a constant
 
 ## notes on gdb
 (gdb) where: show the function call stack frame.
-
+(gdb) print field
+(gdb) next
+(gdb) step
+(gdb) display : print variable every cmd
+(gdb) 
 
 
 
